@@ -329,9 +329,9 @@
    "naive_freehit": 76,
    "naive_freehit_pred": 78.1,
    "naive_freehit_captain": "De Cuyper",
-   "model_rolling": 56,
+   "model_rolling": 39,
    "model_rolling_hits": 0,
-   "model_rolling_pred": 54.3,
+   "model_rolling_pred": 54.2,
    "model_rolling_captain": "Haaland",
    "naive_rolling": 82,
    "naive_rolling_hits": 0,
@@ -342,7 +342,7 @@
    "gw": 11,
    "train_rows": 113260,
    "fpl_average": 35,
-   "availability_snapshot": null,
+   "availability_snapshot": "2026-11-18T22:34:36.989621+00:00",
    "excluded_unregistered": 0,
    "fpl_highest": 106,
    "player_mae_model": 1.46,
@@ -421,15 +421,15 @@
   "totals": {
    "model_freehit": 548,
    "naive_freehit": 464,
-   "model_rolling": 532,
+   "model_rolling": 522,
    "naive_rolling": 394,
    "fpl_average": 467
   },
   "model_rolling_vs_fpl_average": {
-   "mean": 7.2,
-   "sd": 11.1,
-   "total": 65,
-   "weeks_won": 7,
+   "mean": 6.1,
+   "sd": 15.0,
+   "total": 55,
+   "weeks_won": 6,
    "weeks": 9
   },
   "naive_rolling_vs_fpl_average": {
@@ -440,9 +440,9 @@
    "weeks": 9
   },
   "model_rolling_vs_naive_rolling": {
-   "mean": 15.3,
-   "sd": 17.9,
-   "total": 138,
+   "mean": 14.2,
+   "sd": 24.5,
+   "total": 128,
    "weeks_won": 7,
    "weeks": 9
   },
@@ -454,9 +454,9 @@
    "weeks": 9
   },
   "model_freehit_vs_fpl_average": {
-   "mean": 9,
-   "sd": 15.3,
-   "total": 81,
+   "mean": 10.2,
+   "sd": 14.8,
+   "total": 92,
    "weeks_won": 6,
    "weeks": 9
   },
