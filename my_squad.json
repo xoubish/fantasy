@@ -1,8 +1,8 @@
 {
   "manager_name": "My FPL Squad",
   "team_id": null,
-  "free_transfers": 0,
-  "bank_millions": 3.3,
+  "free_transfers": 1,
+  "bank_millions": 2.4,
   "squad": [
     {"name": "Verbruggen", "team": "BHA", "position": "GKP"},
     {"name": "Virgil", "team": "LIV", "position": "DEF"},
@@ -16,7 +16,7 @@
     {"name": "N.Jackson", "team": "AVL", "position": "FWD"},
     {"name": "Isak", "team": "LIV", "position": "FWD"},
     {"name": "Wilson", "team": "COV", "position": "GKP"},
-    {"name": "M.Sangaré", "team": "BRE", "position": "MID"},
+    {"name": "Barnes", "team": "NEW", "position": "MID"},
     {"name": "O'Reilly", "team": "MCI", "position": "DEF"},
     {"name": "João Pedro", "team": "CHE", "position": "FWD"}
   ],
