@@ -5,7 +5,7 @@
    "train_rows": 113260,
    "fpl_average": 51,
    "availability_snapshot": null,
-   "excluded_unregistered": 25,
+   "excluded_unregistered": 29,
    "fpl_highest": 119,
    "player_mae_model": 1.35,
    "player_mae_naive": 1.55,
@@ -46,7 +46,7 @@
    "train_rows": 113260,
    "fpl_average": 69,
    "availability_snapshot": null,
-   "excluded_unregistered": 20,
+   "excluded_unregistered": 24,
    "fpl_highest": 151,
    "player_mae_model": 1.49,
    "player_mae_naive": 1.51,
@@ -87,7 +87,7 @@
    "train_rows": 113260,
    "fpl_average": 48,
    "availability_snapshot": null,
-   "excluded_unregistered": 12,
+   "excluded_unregistered": 16,
    "fpl_highest": 126,
    "player_mae_model": 1.4,
    "player_mae_naive": 1.47,
@@ -128,7 +128,7 @@
    "train_rows": 113260,
    "fpl_average": 58,
    "availability_snapshot": null,
-   "excluded_unregistered": 12,
+   "excluded_unregistered": 16,
    "fpl_highest": 131,
    "player_mae_model": 1.37,
    "player_mae_naive": 1.46,
@@ -172,7 +172,7 @@
    "train_rows": 113260,
    "fpl_average": 59,
    "availability_snapshot": null,
-   "excluded_unregistered": 11,
+   "excluded_unregistered": 15,
    "fpl_highest": 122,
    "player_mae_model": 1.37,
    "player_mae_naive": 1.49,
@@ -215,7 +215,7 @@
    "train_rows": 113260,
    "fpl_average": 45,
    "availability_snapshot": null,
-   "excluded_unregistered": 10,
+   "excluded_unregistered": 14,
    "fpl_highest": 120,
    "player_mae_model": 1.41,
    "player_mae_naive": 1.53,
@@ -259,7 +259,7 @@
    "train_rows": 113260,
    "fpl_average": 47,
    "availability_snapshot": null,
-   "excluded_unregistered": 9,
+   "excluded_unregistered": 13,
    "fpl_highest": 122,
    "player_mae_model": 1.26,
    "player_mae_naive": 1.33,
@@ -302,7 +302,7 @@
    "train_rows": 113260,
    "fpl_average": 55,
    "availability_snapshot": null,
-   "excluded_unregistered": 7,
+   "excluded_unregistered": 11,
    "fpl_highest": 139,
    "player_mae_model": 1.35,
    "player_mae_naive": 1.34,
@@ -343,7 +343,7 @@
    "train_rows": 113260,
    "fpl_average": 35,
    "availability_snapshot": null,
-   "excluded_unregistered": 5,
+   "excluded_unregistered": 9,
    "fpl_highest": 106,
    "player_mae_model": 1.46,
    "player_mae_naive": 1.5,
@@ -384,7 +384,7 @@
    "train_rows": 113260,
    "fpl_average": 46,
    "availability_snapshot": null,
-   "excluded_unregistered": 4,
+   "excluded_unregistered": 8,
    "fpl_highest": 115,
    "player_mae_model": 1.37,
    "player_mae_naive": 1.4,
@@ -425,7 +425,7 @@
    "train_rows": 113260,
    "fpl_average": 43,
    "availability_snapshot": null,
-   "excluded_unregistered": 2,
+   "excluded_unregistered": 6,
    "fpl_highest": 111,
    "player_mae_model": 1.24,
    "player_mae_naive": 1.38,
@@ -466,7 +466,7 @@
    "train_rows": 113260,
    "fpl_average": 48,
    "availability_snapshot": null,
-   "excluded_unregistered": 0,
+   "excluded_unregistered": 4,
    "fpl_highest": 122,
    "player_mae_model": 1.42,
    "player_mae_naive": 1.45,
@@ -501,6 +501,49 @@
    "naive_rolling_hits": 0,
    "naive_rolling_pred": 69.5,
    "naive_rolling_captain": "Haaland"
+  },
+  {
+   "gw": 15,
+   "train_rows": 113260,
+   "fpl_average": 55,
+   "availability_snapshot": null,
+   "excluded_unregistered": 0,
+   "fpl_highest": 145,
+   "player_mae_model": 1.45,
+   "player_mae_naive": 1.45,
+   "player_corr_model": 0.48,
+   "player_corr_naive": 0.5,
+   "max_player_xp": 6.1,
+   "model_freehit": 35,
+   "model_freehit_pred": 58.7,
+   "model_freehit_captain": "Haaland",
+   "model_freehit_xi": [
+    "Kinsky:0",
+    "Mu\u00f1oz:1",
+    "Thiaw:8",
+    "Van de Ven:1",
+    "Van Hecke:0",
+    "Murillo:0",
+    "B.Fernandes:3",
+    "Gibbs-White:2",
+    "Wirtz:3",
+    "Barnes:3",
+    "Haaland (C):6"
+   ],
+   "model_freehit_subs": [
+    "265->112"
+   ],
+   "naive_freehit": 52,
+   "naive_freehit_pred": 70.4,
+   "naive_freehit_captain": "Haaland",
+   "model_rolling": 46,
+   "model_rolling_hits": 0,
+   "model_rolling_pred": 55.9,
+   "model_rolling_captain": "Haaland",
+   "naive_rolling": 59,
+   "naive_rolling_hits": 0,
+   "naive_rolling_pred": 69.6,
+   "naive_rolling_captain": "Haaland"
   }
  ],
  "summary": {
@@ -525,7 +568,8 @@
    11,
    12,
    13,
-   14
+   14,
+   15
   ],
   "use_coach": false,
   "availability_snapshots": {
@@ -540,7 +584,8 @@
    "11": null,
    "12": null,
    "13": null,
-   "14": null
+   "14": null,
+   "15": null
   },
   "planner_params": {
    "transfer_friction": 0.0,
@@ -548,54 +593,54 @@
   },
   "transfer_friction": 0.0,
   "totals": {
-   "model_freehit": 718,
-   "naive_freehit": 604,
-   "model_rolling": 709,
-   "naive_rolling": 494,
-   "fpl_average": 604
+   "model_freehit": 753,
+   "naive_freehit": 656,
+   "model_rolling": 755,
+   "naive_rolling": 553,
+   "fpl_average": 659
   },
   "model_rolling_vs_fpl_average": {
-   "mean": 8.8,
-   "sd": 10.7,
-   "total": 105,
+   "mean": 7.4,
+   "sd": 11.3,
+   "total": 96,
    "weeks_won": 10,
-   "weeks": 12
+   "weeks": 13
   },
   "naive_rolling_vs_fpl_average": {
-   "mean": -9.2,
-   "sd": 14.5,
-   "total": -110,
-   "weeks_won": 3,
-   "weeks": 12
+   "mean": -8.2,
+   "sd": 14.4,
+   "total": -106,
+   "weeks_won": 4,
+   "weeks": 13
   },
   "model_rolling_vs_naive_rolling": {
-   "mean": 17.9,
-   "sd": 16.4,
-   "total": 215,
+   "mean": 15.5,
+   "sd": 17.7,
+   "total": 202,
    "weeks_won": 10,
-   "weeks": 12
+   "weeks": 13
   },
   "model_freehit_vs_naive_freehit": {
-   "mean": 9.5,
-   "sd": 20.2,
-   "total": 114,
+   "mean": 7.5,
+   "sd": 20.7,
+   "total": 97,
    "weeks_won": 10,
-   "weeks": 12
+   "weeks": 13
   },
   "model_freehit_vs_fpl_average": {
-   "mean": 9.5,
-   "sd": 13.3,
-   "total": 114,
+   "mean": 7.2,
+   "sd": 15.0,
+   "total": 94,
    "weeks_won": 9,
-   "weeks": 12
+   "weeks": 13
   },
-  "freehit_prediction_bias": -0.8,
+  "freehit_prediction_bias": 1.1,
   "player_level": {
-   "n": 6706,
-   "model_mae": 1.374,
+   "n": 7279,
+   "model_mae": 1.38,
    "naive_mae": 1.449,
-   "model_corr": 0.527,
-   "naive_corr": 0.447
+   "model_corr": 0.523,
+   "naive_corr": 0.45
   },
   "total_hits_model_rolling": 0,
   "total_hits_naive_rolling": 0
