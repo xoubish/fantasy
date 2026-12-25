@@ -577,9 +577,9 @@
    "naive_freehit": 92,
    "naive_freehit_pred": 69.5,
    "naive_freehit_captain": "Haaland",
-   "model_rolling": 104,
+   "model_rolling": 94,
    "model_rolling_hits": 0,
-   "model_rolling_pred": 56.2,
+   "model_rolling_pred": 55.6,
    "model_rolling_captain": "Haaland",
    "naive_rolling": 93,
    "naive_rolling_hits": 0,
@@ -638,14 +638,14 @@
   "totals": {
    "model_freehit": 837,
    "naive_freehit": 748,
-   "model_rolling": 859,
+   "model_rolling": 849,
    "naive_rolling": 646,
    "fpl_average": 727
   },
   "model_rolling_vs_fpl_average": {
-   "mean": 9.4,
-   "sd": 13.1,
-   "total": 132,
+   "mean": 8.7,
+   "sd": 11.9,
+   "total": 122,
    "weeks_won": 11,
    "weeks": 14
   },
@@ -657,9 +657,9 @@
    "weeks": 14
   },
   "model_rolling_vs_naive_rolling": {
-   "mean": 15.2,
-   "sd": 17.1,
-   "total": 213,
+   "mean": 14.5,
+   "sd": 17.5,
+   "total": 203,
    "weeks_won": 11,
    "weeks": 14
   },

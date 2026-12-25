@@ -34,13 +34,13 @@
       "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
       "sha256": "388aab6c8aa8ad2b4babc7974298ce110550bbb7217882b21230683d573e04e5",
       "rows": 160,
-      "downloaded_at": "2026-12-22T15:23:06.737081+00:00"
+      "downloaded_at": "2026-12-25T17:17:58.058752+00:00"
     },
     "fixtures.csv": {
       "url": "https://www.football-data.co.uk/fixtures.csv",
-      "sha256": "c9bbdab705f4e8fa141736326e9e4618ba2d02e1be4723af9a218a966e169138",
-      "rows": 10,
-      "downloaded_at": "2026-12-22T15:23:07.833862+00:00"
+      "sha256": "43318fd7f5e275f8083a567429f2827507ddb7e4a23799d34d5e8f261696df2d",
+      "rows": 96,
+      "downloaded_at": "2026-12-25T17:17:58.839102+00:00"
     }
   },
   "source": "https://www.football-data.co.uk",
