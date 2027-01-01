@@ -1,83 +1,78 @@
 # FPL Weekly Data & News Prediction Report
 
 - **Recommended Formation:** `3-5-2`
-- **Captain (2x):** **Gabriel** (FUL (A)) — `10.3 xP`
-- **Vice-Captain:** **Ødegaard** (FUL (A)) — `4.6 xP`
-- **Projected Total Score:** **47.9 pts** *(Floor: 22 pts | Ceiling: 119 pts)*
+- **Captain (2x):** **Wirtz** (COV (H)) — `10.8 xP`
+- **Vice-Captain:** **Gabriel** (IPS (H)) — `5.1 xP`
+- **Projected Total Score:** **50.8 pts** *(Floor: 24 pts | Ceiling: 126 pts)*
 
 ## 1. Optimal Starting XI
 
 | Pos | Player | Club | Fixture | 3Yr PPG | CS% | 2+GC% | Start% | Cameo% | News Risk | xP (Range) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| **GKP** | **Verbruggen** ★ | BHA | `TOT (A)` | 3.5 | 25% | 40% | 92% | 1% | `NONE` | **3.1** *(2–7)* |
-| **DEF** | **Gabriel** ★ **(C)** | ARS | `FUL (A)` | 5.2 | 34% | 30% | 89% | 4% | `NONE` | **10.3** *(4–22)* |
-| **DEF** | **Justin** | LEE | `HUL (A)` | 3.4 | 28% | 35% | 79% | 9% | `NONE` | **4.2** *(2–10)* |
-| **DEF** | **O'Reilly** | MCI | `EVE (A)` | 5.3 | 30% | 34% | 37% | 36% | `CAMEO_ROTATION_RISK` | **2.5** *(0–7)* |
-| **MID** | **Rice** | ARS | `FUL (A)` | 4.7 | 34% | 28% | 89% | 5% | `NONE` | **4.3** *(2–11)* |
-| **MID** | **Ødegaard** **(V)** | ARS | `FUL (A)` | 5.1 | 35% | 28% | 85% | 7% | `NONE` | **4.6** *(2–11)* |
-| **MID** | **Wirtz** ★ | LIV | `AVL (A)` | 5.2 | 24% | 42% | 69% | 16% | `ROTATION_RISK` | **3.3** *(2–10)* |
-| **MID** | **Groß** ★ | BHA | `TOT (A)` | 4.8 | 25% | 40% | 89% | 5% | `NONE` | **4.1** *(2–10)* |
-| **MID** | **Barnes** ★ | NEW | `NFO (H)` | 6.0 | 28% | 36% | 85% | 9% | `NONE` | **4.2** *(2–11)* |
-| **FWD** | **N.Jackson** ★ | AVL | `LIV (H)` | 5.1 | 37% | 27% | 88% | 7% | `NONE` | **3.8** *(2–10)* |
-| **FWD** | **Isak** | LIV | `AVL (A)` | 6.4 | 26% | 39% | 72% | 18% | `NONE` | **3.1** *(2–10)* |
+| **GKP** | **Verbruggen** ★ | BHA | `MUN (H)` | 3.5 | 34% | 30% | 93% | 1% | `NONE` | **3.1** *(2–7)* |
+| **DEF** | **Gabriel** **(V)** | ARS | `IPS (H)` | 5.2 | 47% | 18% | 87% | 4% | `NONE` | **5.1** *(2–11)* |
+| **DEF** | **Justin** | LEE | `EVE (H)` | 3.5 | 44% | 20% | 75% | 12% | `NONE` | **3.9** *(2–9)* |
+| **DEF** | **O'Reilly** | MCI | `TOT (H)` | 5.4 | 43% | 21% | 65% | 19% | `ROTATION_RISK` | **3.2** *(2–9)* |
+| **MID** | **Rice** | ARS | `IPS (H)` | 4.7 | 47% | 18% | 85% | 6% | `NONE` | **4.0** *(2–10)* |
+| **MID** | **Ødegaard** | ARS | `IPS (H)` | 5.0 | 48% | 17% | 82% | 8% | `NONE` | **4.4** *(2–11)* |
+| **MID** | **Wirtz** ★ **(C)** | LIV | `COV (H)` | 5.4 | 38% | 26% | 83% | 9% | `NONE` | **10.8** *(4–26)* |
+| **MID** | **Groß** ★ | BHA | `MUN (H)` | 4.8 | 33% | 30% | 89% | 5% | `NONE` | **4.5** *(2–11)* |
+| **MID** | **Barnes** ★ | NEW | `CHE (A)` | 6.2 | 14% | 57% | 89% | 6% | `NONE` | **3.8** *(2–10)* |
+| **FWD** | **N.Jackson** ★ | AVL | `BOU (A)` | 5.0 | 25% | 41% | 82% | 11% | `NONE` | **3.4** *(2–10)* |
+| **FWD** | **Isak** | LIV | `COV (H)` | 6.4 | 39% | 24% | 72% | 19% | `NONE` | **4.2** *(2–12)* |
 
 ## 2. Recommended Bench Order
 
 | Slot | Pos | Player | Club | Fixture | Start% | Cameo% | News / Press Conference Status | xP |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| **GKP** | GKP | **Wilson** | COV | `BRE (H)` | 0% | 0% | Minutes model: 0% to play 60+, 0% cameo. | **0.0** |
-| **1. Sub** | FWD | **João Pedro** | CHE | `IPS (A)` | 5% | 22% | Your note says the player is out; FPL flags 75% chance of playing; Minutes model: 71% to play 60+, 21% cameo. | **0.5** |
-| **2. Sub** | DEF | **Virgil** | LIV | `AVL (A)` | 9% | 9% | FPL flags 50% chance of playing; Minutes model: 19% to play 60+, 11% cameo. | **0.5** |
-| **3. Sub** | DEF | **Dunk** | BHA | `TOT (A)` | 0% | 0% | Ruled out by the official FPL injury/suspension flag. | **0.0** |
+| **GKP** | GKP | **Wilson** | COV | `LIV (A)` | 1% | 0% | Minutes model: 1% to play 60+, 0% cameo. | **0.0** |
+| **1. Sub** | FWD | **João Pedro** | CHE | `NEW (H)` | 5% | 38% | Your note says the player is out; Minutes model: 49% to play 60+, 38% cameo. | **0.7** |
+| **2. Sub** | DEF | **Virgil** | LIV | `COV (H)` | 5% | 8% | FPL flags 25% chance of playing; Minutes model: 21% to play 60+, 11% cameo. | **0.4** |
+| **3. Sub** | DEF | **Dunk** | BHA | `MUN (H)` | 0% | 0% | Ruled out by the official FPL injury/suspension flag. | **0.0** |
 
 ## 3. News & Tactical Alerts
 
-- Cameo risk (Virgil - BENCHED): FPL flags 50% chance of playing; Minutes model: 19% to play 60+, 11% cameo.
 - Unavailable (Dunk): Ruled out by the official FPL injury/suspension flag.
-- Cameo risk (O'Reilly - STARTED): Minutes model: 37% to play 60+, 36% cameo.
-- Cameo risk (João Pedro - BENCHED): Your note says the player is out; FPL flags 75% chance of playing; Minutes model: 71% to play 60+, 21% cameo.
-- **Virgil News:** [FPL Official] Knee injury - 50% chance of playing
+- Cameo risk (João Pedro - BENCHED): Your note says the player is out; Minutes model: 49% to play 60+, 38% cameo.
+- **Virgil News:** [FPL Official] Knee injury - 25% chance of playing
 - **Dunk News:** [FPL Official] Hip injury - Unknown return date
-- **Wilson News:** [The Guardian Premier League] Why does the Premier League season so far feel like a mess? | Jonathan Wilson
-- **Wilson News:** [The Guardian Premier League] Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson
-- **João Pedro News:** [FPL Official] Knee injury - 75% chance of playing
+- **Gabriel News:** [BBC Sport Premier League] Real Madrid agree to sign Gabriel, 16, on three-year deal
+- **Gabriel News:** [The Guardian Premier League] Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live
 - **João Pedro News:** [FPL Official Flag] João Pedro red-flagged and unavailable
-- **João Pedro News:** [BBC Sport Premier League] Joao Pedro scores hat-trick as Chelsea win at Coventry
-- **João Pedro News:** [The Guardian Premier League] João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry
 
 ## 4. Top 1-Transfer Upgrades (FT: 1 | Bank: £2.4m)
 
 | Out | In | Club & Fixture | Cost Diff | Starting XI Gain | Hit-Adjusted Gain |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| Virgil (£6.4m) | **Bogle** (£4.9m) | LEE `HUL (A)` | -1.5m | **+3.0 xP** | `+3.0 xP` |
-| Dunk (£4.4m) | **Bogle** (£4.9m) | LEE `HUL (A)` | +0.5m | **+3.0 xP** | `+3.0 xP` |
-| Virgil (£6.4m) | **Gvardiol** (£5.5m) | MCI `EVE (A)` | -0.9m | **+2.8 xP** | `+2.8 xP` |
-| Dunk (£4.4m) | **Gvardiol** (£5.5m) | MCI `EVE (A)` | +1.1m | **+2.8 xP** | `+2.8 xP` |
-| Virgil (£6.4m) | **Muharemović** (£5.5m) | LEE `HUL (A)` | -0.9m | **+2.7 xP** | `+2.7 xP` |
+| Virgil (£6.3m) | **Mukiele** (£5.3m) | SUN `HUL (H)` | -1.0m | **+2.0 xP** | `+2.0 xP` |
+| Dunk (£4.4m) | **Mukiele** (£5.3m) | SUN `HUL (H)` | +0.9m | **+2.0 xP** | `+2.0 xP` |
+| Virgil (£6.3m) | **Hume** (£4.2m) | SUN `HUL (H)` | -2.1m | **+1.9 xP** | `+1.9 xP` |
+| Dunk (£4.4m) | **Hume** (£4.2m) | SUN `HUL (H)` | -0.2m | **+1.9 xP** | `+1.9 xP` |
+| Virgil (£6.3m) | **O'Nien** (£3.9m) | SUN `HUL (H)` | -2.4m | **+1.8 xP** | `+1.8 xP` |
 
 ## 4b. Multi-Gameweek Transfer Plan (FT banked to 5, -4 per extra transfer)
 
 | GW | Free transfers | Out | In | Hit | Captain | XI xP |
 | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
-| 18 | 1 | Virgil | **Gvardiol** (£5.5m) | 0 | Gabriel | 49.9 |
-| 19 | 1 | — | — | 0 | Gabriel | 52.2 |
-| 20 | 2 | — | — | 0 | Gabriel | 48.0 |
-| 21 | 3 | — | — | 0 | Gvardiol | 50.1 |
+| 19 | 1 | Virgil | **Jacquet** (£5.4m) | 0 | Wirtz | 51.6 |
+| 20 | 1 | — | — | 0 | Jacquet | 48.3 |
+| 21 | 2 | — | — | 0 | Wirtz | 51.8 |
+| 22 | 3 | — | — | 0 | Gabriel | 47.5 |
 
-> Plan value (xP minus hits over 4 GWs): **200.2** | hits taken: 0. Selling prices are assumed equal to current prices.
+> Plan value (xP minus hits over 4 GWs): **199.2** | hits taken: 0. Selling prices are assumed equal to current prices.
 
-## 5. Unlimited Free Hit / Dream XI Comparison (`5-4-1` — 62.1 xP)
+## 5. Unlimited Free Hit / Dream XI Comparison (`3-5-2` — 59.8 xP)
 
 | Pos | Player | Club | Price | Fixture | 3Yr PPG | xP |
 | :--- | :--- | :--- | :---: | :--- | :---: | :---: |
-| **GKP** | **Raya** | ARS | £6.2m | `FUL (A)` | 4.1 | **4.0** |
-| **DEF** | **Bogle** | LEE | £4.9m | `HUL (A)` | 3.2 | **5.2** |
-| **DEF** | **Gabriel** | ARS | £8.4m | `FUL (A)` | 5.2 | **5.2** |
-| **DEF** | **Gvardiol** | MCI | £5.5m | `EVE (A)` | 4.7 | **4.9** |
-| **DEF** | **Muharemović** | LEE | £5.5m | `HUL (A)` | 5.1 | **4.8** |
-| **DEF** | **Elvedi** | LEE | £4.5m | `HUL (A)` | 4.2 | **4.8** |
-| **MID** | **B.Fernandes** **(C)** | MUN | £11.7m | `SUN (H)` | 5.6 | **13.1** |
-| **MID** | **Rogers** | CHE | £8.1m | `IPS (A)` | 4.7 | **4.7** |
-| **MID** | **Ødegaard** | ARS | £6.8m | `FUL (A)` | 5.1 | **4.6** |
-| **MID** | **Palmer** | CHE | £9.5m | `IPS (A)` | 6.3 | **4.6** |
-| **FWD** | **Haaland** **(V)** | MCI | £15.9m | `EVE (A)` | 7.0 | **6.2** |
+| **GKP** | **Raya** | ARS | £6.2m | `IPS (H)` | 4.1 | **4.0** |
+| **DEF** | **Gabriel** | ARS | £8.4m | `IPS (H)` | 5.2 | **5.1** |
+| **DEF** | **Mukiele** | SUN | £5.3m | `HUL (H)` | 4.7 | **4.8** |
+| **DEF** | **Hume** | SUN | £4.2m | `HUL (H)` | 3.6 | **4.7** |
+| **MID** | **Wirtz** **(V)** | LIV | £8.1m | `COV (H)` | 5.4 | **5.4** |
+| **MID** | **Szoboszlai** | LIV | £6.9m | `COV (H)` | 4.8 | **4.7** |
+| **MID** | **Gibbs-White** | NFO | £7.9m | `FUL (H)` | 4.8 | **4.7** |
+| **MID** | **Rogers** | CHE | £8.2m | `NEW (H)` | 4.8 | **4.7** |
+| **MID** | **Palmer** | CHE | £9.5m | `NEW (H)` | 6.3 | **4.6** |
+| **FWD** | **Haaland** **(C)** | MCI | £15.9m | `TOT (H)` | 7.0 | **12.4** |
+| **FWD** | **Thiago** | BRE | £8.0m | `CRY (H)` | 4.8 | **4.6** |
